@@ -49,14 +49,14 @@ body{
 
   input[type="submit"] {
     padding-top: 2rem 0;
-    background-color:#59c4eb;
-    border-radius:8px;
-    display:inline-block;
-    cursor:pointer;
-    color:black;
-    font-family:Arial;
-    font-size:20px;
-    padding:13px 32px;
+    background-color: #59c4eb;
+    border-radius: 8px;
+    display: inline-block;
+    cursor: pointer;
+    color: black;
+    font-family: Arial;
+    font-size: 20px;
+    padding: 13px 32px;
   }
 
   input {
@@ -68,22 +68,22 @@ body{
     box-shadow: none;
     box-sizing: border-box;
   }
-  
-  button{
-      background-color:#59c4eb;
-      border-radius:8px;
-      display:inline-block;
-      cursor:pointer;
-      color:black;
-      font-family:Arial;
-      font-size:20px;
-      padding:13px 32px;
+
+  button {
+    background-color: #59c4eb;
+    border-radius: 8px;
+    display: inline-block;
+    cursor: pointer;
+    color: black;
+    font-family: Arial;
+    font-size: 20px;
+    padding: 13px 32px;
   }
   
   .dive {
-    height:580px;
+    height: 580px;
     width: 800px;
-    border: 5px solid #FFFFFF;
+    border: 5px solid #ffffff;
     border-radius: 10px;
     background-color: white;
     margin-top: 2rem;
@@ -91,28 +91,64 @@ body{
   }
 
   .dive2 {
-    height:580px;
+    height: 580px;
     width: 800px;
-    border: 5px solid #FFFFFF;
+    border: 5px solid #ffffff;
     border-radius: 10px;
     background-color: white;
     margin-top: 2rem;
     margin-left: 19rem;
   }
-    
-  #popUpBox{
-    width: 500px;
-    overflow: hidden;
-    background: rgb(255, 243, 243);
-    border-color: black;
-    box-shadow: 0 0 10px black;
+
+  /* Caja del pop-up */
+  #popUpBox {
+    width: 420px;
+    max-width: 90%;
+    background: #fff;
+    color: #111;
     border-radius: 10px;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 9999;
-    padding: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    padding: 20px;
     text-align: center;
-    display: none;
+  }
+
+  /* Overlay: cubre toda la pantalla */
+  #popUpOverlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.6) !important; /* fondo semitransparente */
+    display: none; /* oculto por defecto */
+    align-items: center; /* centra verticalmente */
+    justify-content: center; /* centra horizontalmente */
+    z-index: 9999 !important;
+  }
+
+  #popUpBox h2 {
+    margin: 0.5rem 0;
+    color: #222;
+  }
+
+  #popUpBox p {
+    color: #333;
+    font-size: 14px;
+  }
+
+  .btn {
+    background-color: #59c4eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: black;
+    font-family: Arial;
+    font-size: 16px;
+    padding: 10px 18px;
+    margin: 0 6px;
+  }
+
+  .btn:hover {
+    background-color: #48b3da;
+    transition: background-color 0.3s ease;
   }
