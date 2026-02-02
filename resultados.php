@@ -12,7 +12,7 @@
 <body>
     <div class="dive2" style="text-align: center;">
         <h1>Resultados</h1>
-        <hr style="width:80%; margin:1rem auto;"> <img src="./bear-good-job.webp" alt="Bear Good Job" width="200" height="300">
+        <hr style="width:80%;"> <img src="./bear-good-job.webp" alt="Bear Good Job" width="200" height="300">
         <br>
         <?php 
             // Captura y sanitiza datos enviados por POST 
@@ -25,11 +25,14 @@
             $age = s($_POST['Age'] ?? '');
             $city = s($_POST['City'] ?? '');
             $hob = s($_POST['Hobbie'] ?? '');
+            $birth = s($_POST['Birth'] ?? '');
+
             if ($name === '' && $age === '' && $city === '' && $hob === '') {
                 echo "<p>No se recibieron datos. Si quieres volver a ingresar, usa el botón.</p>";
             } else {
                 echo "<div style='text-align:left; display:inline-block; padding:1rem;'>";
                 echo "<p><strong>Nombre:</strong> $name</p>";
+                echo "<p><strong>Fecha de Nacimiento:</strong> $birth</p>";
                 echo "<p><strong>Edad:</strong> $age</p>";
                 echo "<p><strong>Ciudad:</strong> $city</p>";
                 echo "<p><strong>Pasatiempo:</strong> $hob</p>";
@@ -56,7 +59,7 @@
             </div>
         </div>
     </div>
-    
+
     <script src="app.js"></script>
 </body>
 

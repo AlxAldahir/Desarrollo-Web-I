@@ -33,10 +33,15 @@
             <input type="text" id="City" name="City" placeholder="Ingresa tu ciudad">
 
             <hr>
+            <label for="Birth">Fecha de nacimiento:</label>
+            <input type="date" id="Birth" name="Birth" placeholder="Ingresa tu fecha de nacimiento">
+
+            <hr>
             <label for="Hobbie">Pasatiempo favorito:</label>
             <input type="text" id="Hobbie" name="Hobbie" placeholder=" Ingresa pasatiempo favorito">
             <hr>
             <br><br>
+            
             
             <!-- Botón para ir a la página de resultados -->
             <button type="submit" class="btn">¡Ingresamos Datos!</button>            
