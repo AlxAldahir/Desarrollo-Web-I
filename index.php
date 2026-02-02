@@ -33,6 +33,7 @@
             <input type="text" id="City" name="City" placeholder="Ingresa tu ciudad">
 
             <hr>
+            <!-- Entrada de tipo fecha para formato de fecha automatico -->
             <label for="Birth">Fecha de nacimiento:</label>
             <input type="date" id="Birth" name="Birth" placeholder="Ingresa tu fecha de nacimiento">
 

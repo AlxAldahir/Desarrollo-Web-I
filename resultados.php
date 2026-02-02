@@ -14,22 +14,32 @@
         <h1>Resultados</h1>
         <hr style="width:80%;"> <img src="./bear-good-job.webp" alt="Bear Good Job" width="200" height="300">
         <br>
+
+        <!-- Bloque PHP para procesar y mostrar datos -->
         <?php 
             // Captura y sanitiza datos enviados por POST 
             function s($v)
             {
+                //htmlspecialchars es una función de php que convierte caracteres especiales en entidades HTML
                 return htmlspecialchars(trim($v ?? ''), ENT_QUOTES, 'UTF-8');
             }
             
+            // Asignamos los valores sanitizados a variables
             $name = s($_POST['Name'] ?? '');
             $age = s($_POST['Age'] ?? '');
             $city = s($_POST['City'] ?? '');
             $hob = s($_POST['Hobbie'] ?? '');
             $birth = s($_POST['Birth'] ?? '');
 
-            if ($name === '' && $age === '' && $city === '' && $hob === '') {
+            // Condicional para verificar si se recibieron datos
+            if ($name === '' && $age === '' && $city === '' && $hob === '' && $birth === '') 
+            {
+                //Si no se recibieron datos, mostrar mensaje
                 echo "<p>No se recibieron datos. Si quieres volver a ingresar, usa el botón.</p>";
-            } else {
+            } 
+            else 
+            {
+                //Si se recibieron datos, mostrarlos en pantalla
                 echo "<div style='text-align:left; display:inline-block; padding:1rem;'>";
                 echo "<p><strong>Nombre:</strong> $name</p>";
                 echo "<p><strong>Fecha de Nacimiento:</strong> $birth</p>";
@@ -39,8 +49,10 @@
                 echo "</div>";
             }
         ?>
+        
         <br>
         <h2>Bien Hecho</h2> 
+
         <!-- Botón que abre el pop-up --> 
         <button id="openModalBtn" class="btn">Volver a ingresar</button>
     </div> 
@@ -60,6 +72,7 @@
         </div>
     </div>
 
+    <!-- Importación del archivo JavaScript -->
     <script src="app.js"></script>
 </body>
 

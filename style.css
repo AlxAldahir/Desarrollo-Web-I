@@ -1,4 +1,4 @@
-body{
+  body{
     margin: 0;
     padding: 0;
     font-family: sans-serif;
@@ -112,7 +112,9 @@ body{
     text-align: center;
   }
 
-  /* Overlay: cubre toda la pantalla */
+  /* Overlay: cubre toda la pantalla 
+   usamos important para asegurarnos que estos estilos se apliquen sobre otros
+  */
   #popUpOverlay {
     position: fixed !important;
     top: 0 !important;
